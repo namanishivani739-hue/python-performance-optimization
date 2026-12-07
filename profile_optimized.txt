@@ -1,0 +1,22 @@
+         1793626 function calls in 0.340 seconds
+
+   Ordered by: cumulative time
+   List reduced from 32 to 14 due to restriction <14>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    0.340    0.340 /home/claude/yuva_week4_optimization/app_optimized.py:90(run_pipeline)
+        1    0.008    0.008    0.316    0.316 /home/claude/yuva_week4_optimization/app_optimized.py:85(matrix_multiply)
+    14402    0.156    0.000    0.309    0.000 {built-in method builtins.sum}
+  1742400    0.153    0.000    0.153    0.000 /home/claude/yuva_week4_optimization/app_optimized.py:87(<genexpr>)
+        1    0.003    0.003    0.015    0.015 /home/claude/yuva_week4_optimization/app_optimized.py:50(word_frequency)
+     5001    0.002    0.000    0.010    0.000 /usr/lib/python3.12/collections/__init__.py:669(update)
+     5000    0.002    0.000    0.004    0.000 {built-in method builtins.isinstance}
+     5000    0.004    0.000    0.004    0.000 {built-in method _collections._count_elements}
+        1    0.003    0.003    0.003    0.003 /home/claude/yuva_week4_optimization/app_optimized.py:58(build_report)
+        1    0.003    0.003    0.003    0.003 /home/claude/yuva_week4_optimization/app_optimized.py:23(aggregate_sales_by_customer)
+     5000    0.001    0.000    0.002    0.000 <frozen abc>:117(__instancecheck__)
+        1    0.001    0.001    0.002    0.002 /home/claude/yuva_week4_optimization/app_optimized.py:11(find_duplicate_ids)
+     5000    0.002    0.000    0.002    0.000 {method 'split' of 'str' objects}
+     5000    0.001    0.000    0.001    0.000 {built-in method _abc._abc_instancecheck}
+
+
